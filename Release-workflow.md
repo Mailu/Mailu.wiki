@@ -52,7 +52,7 @@ go to https://github.com/Mailu/Mailu/releases and create a new release. Indicate
 
 ## Summarized
 - [ ] Create new branch for release.
-- [ ] Update workflow CI.yml to use the new branch (.github/workflows/CI.yml)
+- [ ] Update workflow multiarch.yml to use the new branch (.github/workflows/multiarch.yml)
 - [ ] Update mergify with new version/branch.
 - [ ] Generate towncrier changelog and add it to CHANGELOG.md
 - [ ] Write short upgrade instructions for CHANGELOG.md
