@@ -61,7 +61,7 @@ go to https://github.com/Mailu/Mailu/releases and create a new release. Indicate
 - [ ] Update docs/conf.py
   - [ ] `versions:` with new version if it is not already listed here.
   - [ ] `stable_version:` to new stable version.
-- [ ] Update stats endpoint url for new release.
+- [ ] Update stats endpoint url for new release (core/admin/mailu/configuration.py).
 - [ ] Additional steps for Infrastructure project.
   - [ ]   Update docs/.env with new version
   - [ ]   Update setup/.env with new version
